@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu | Brew & Bean</title>
+    <link rel="stylesheet" href="foodMenu.css">
+</head>
+<body>
+    <div class="container">
+        <img src="img/LogoCoffy.png" class="logo">
+        <h1>Food Menu</h1>
+        <!-- COFFEE -->
+        <h2>☕ Coffee</h2>
+        <div class="menu-item">
+            <!-- CHANGE FOR THIS:
+            <img src="img/espresso.jpg" class="food-img">
+            -->
+            <a href="productPages/Espresso.html"><img src="img/Expresso.jpg" class="food-img" ></a>
+            <div class="info">
+            <h3>Espresso</h3>
+            <p>
+            Rich and bold coffee made from premium beans.
+            </p>
+            <p>$3.99</p>
+            <button class="cart-btn" onclick="addToCart('Espresso',3.99)">
+             Add to Cart
+            </button>
+            </div>
+        </div>
+        <div class="menu-item">
+            <!-- CHANGE FOR THIS:
+            <img src="img/latte.jpg" class="food-img">
+            -->
+            <a href="productPages/Latte.html"><img src="img/latte.webp" class="food-img" ></a>
+            <div class="info">
+                <h3>Latte</h3>
+                <p>
+                Smooth espresso blended with steamed milk.
+                </p>
+                <p>$5.49</p>
+                <button class="cart-btn" onclick="addToCart('Latte',5.49)">
+                Add to Cart
+                </button>
+            </div>
+        </div>
+        <div class="menu-item">
+            <!-- CHANGE FOR THIS:
+            <img src="img/cappuccino.jpg" class="food-img">
+            -->
+            <a href="productPages/Cappuccino.html"><img src="img/cappuccino.webp" class="food-img" ></a>
+            <div class="info">
+            <h3>Cappuccino</h3>
+            <p>
+             Classic Italian coffee with rich foam.
+            </p>
+            <p>$4.99</p>
+            <button class="cart-btn" onclick="addToCart('Cappuccino',4.99)">
+            Add to Cart
+            </button>
+            </div>
+        </div>
+        <!-- DESSERTS -->
+        <h2>🍰 Desserts</h2>
+        <div class="menu-item">
+            <!-- CHANGE FOR THIS:
+            <img src="img/cheesecake.jpg" class="food-img">
+            -->
+            <a href="productPages/Cheesecake.html"><img src="img/cheesecake.webp" class="food-img" ></a>
+            <div class="info">
+                <h3>Cheesecake</h3>
+                <p> Creamy cheesecake served fresh daily.</p>
+                <p>$6.99</p>
+                <button class="cart-btn" onclick="addToCart('Cheesecake',6.99)">
+                Add to Cart
+                </button>
+            </div>
+        </div>
+        <div class="menu-item">
+            <!-- CHANGE FOR THIS:
+            <img src="img/chocolatecake.jpg" class="food-img">
+            -->
+            <a href="productPages/ChocolateCake.html"><img src="img/chocolateCake.jpg" class="food-img" ></a>
+            <div class="info">
+                <h3>Chocolate Cake</h3>
+                <p>
+                    Rich chocolate layers with smooth frosting.
+                </p>
+                <p>$5.99</p>
+                <button class="cart-btn" onclick="addToCart('Chocolate Cake',5.99)">
+                Add to Cart
+                </button>
+            </div>
+        </div>
+        <!-- BAKERY -->
+        <h2>🥐 Bakery</h2>
+        <div class="menu-item">
+            <!-- CHANGE FOR THIS:
+            <img src="img/croissant.jpg" class="food-img">
+            -->
+           <a href="productPages/Croissant.html"><img src="img/croissant.jpg" class="food-img" ></a>
+            <div class="info">
+                <h3>Croissant</h3>
+                <p> Fresh buttery pastry baked every morning.</p>
+                <p>$4.99</p>
+                <button class="cart-btn" onclick="addToCart('Croissant',4.99)">
+                Add to Cart
+                </button>
+            </div>
+        </div>
+        <!-- COLD DRINKS -->
+        <h2>🥤 Cold Drinks</h2>
+        <div class="menu-item">
+            <!-- CHANGE FOR THIS:
+            <img src="img/icedcoffee.jpg" class="food-img">
+            -->
+            <a href="productPages/IcedCoffee.html"><img src="img/iceCoffe.jpg" class="food-img" ></a>
+            <div class="info">
+                <h3>Iced Coffee</h3>
+                <p>Refreshing coffee served over ice.</p>
+                <p>$4.99</p>
+               <button class="cart-btn" onclick="addToCart('Iced Coffee',4.49)">
+                Add to Cart
+                </button>
+            </div>
+        </div>
+        <!-- SEASONAL -->
+        <h2>🧋 Seasonal Drinks</h2>
+        <div class="menu-item">
+            <!-- CHANGE FOR THIS:
+            <img src="img/pumpkinlatte.jpg" class="food-img">
+            -->
+           <a href="productPages/PumpkinSpiceLatte.html"><img src="img/PumpkinSpiceLatte.jpg" class="food-img" ></a>
+            <div class="info">
+                <h3>Pumpkin Spice Latte</h3>
+                <p>Seasonal favorite available for a limited time.</p>
+                <p>$6.49</p>
+            <button class="cart-btn" onclick="addToCart('Pumpkin Spice Latte',6.49)">
+            Add to Cart
+            </button>
+            </div>
+        </div>
+        <!-- SPECIALS -->
+        <h2>🎁 Specials</h2>
+        <div class="menu-item">
+            <!-- CHANGE FOR THIS:
+            <img src="img/breakfastcombo.jpg" class="food-img">
+            -->
+            <a href="productPages/BreakfastCombo.html"><img src="img/BreakfastCombo.jpg" class="food-img" ></a>
+            <div class="info">
+                <h3>Breakfast Combo</h3>
+                <p>Coffee and pastry combo at a special price.</p>
+                <p>$8.99</p>
+              <button class="cart-btn" onclick="addToCart('Breakfast Combo',8.99)">
+              Add to Cart
+              </button>
+            </div>
+        </div>
+        <button onclick="window.location.href='storeInfo4.html'">
+            Back to Store
+        </button>
+        <button id="checkoutBtn" onclick="window.location.href='checkout.html'"> 🛒 Checkout (0) </button>
+
+    </div>
+    <script src="foodMenu.js"></script>
+</body>
+</html>

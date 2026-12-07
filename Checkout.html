@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Brew & Bean</title>
+
+    <link rel="stylesheet"
+    href="checkout.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <img
+        src="img/LogoCoffy.png"
+        class="logo">
+
+        <h1>Checkout</h1>
+
+        <div class="checkout-card">
+
+            <h2>Your Order</h2>
+
+            <div id="cartItems"></div>
+
+            <div class="summary">
+
+                <div class="item">
+
+                    <span>Subtotal</span>
+
+                    <span id="subtotal">
+                        $0.00
+                    </span>
+
+                </div>
+
+                <div class="item">
+
+                    <span>Tax</span>
+
+                    <span id="tax">
+                        $0.00
+                    </span>
+
+                </div>
+
+                <div class="item total">
+
+                    <span>Total</span>
+
+                    <span id="total">
+                        $0.00
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="order-type">
+
+                <h3>Order Type</h3>
+
+                <label>
+
+                    <input
+                    type="radio"
+                    name="orderType"
+                    value="Dine In"
+                    checked>
+
+                    Dine In
+
+                </label>
+
+                <label>
+
+                    <input
+                    type="radio"
+                    name="orderType"
+                    value="To Go">
+
+                    To Go
+
+                </label>
+
+            </div>
+
+            <button id="placeOrderBtn">
+
+                Place Order
+
+            </button>
+
+            <button
+            onclick="window.location.href='FoodMenu2.html'">
+
+                Back To Menu
+
+            </button>
+
+            <p id="orderMessage"></p>
+
+        </div>
+
+    </div>
+
+    <script src="checkout.js"></script>
+
+</body>
+
+</html>

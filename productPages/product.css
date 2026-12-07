@@ -1,0 +1,298 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(
+        180deg,
+        #8B5E3C 0%,
+        #B08968 35%,
+        #DDBEA9 70%,
+        #F5EBE0 100%
+    );
+
+    min-height:100vh;
+
+}
+
+.product-container{
+
+    max-width:700px;
+
+    margin:30px auto;
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 15px 35px rgba(
+        0,
+        0,
+        0,
+        .2
+    );
+
+}
+
+
+.product-logo{
+
+    width:180px;
+
+    display:block;
+
+    margin:20px auto;
+
+}
+
+.product-image{
+
+    width:100%;
+
+    height:400px;
+
+    object-fit:cover;
+
+}
+
+
+.product-content{
+
+    padding:30px;
+
+}
+
+h1{
+
+    text-align:center;
+
+    color:#5a3418;
+
+    font-size:48px;
+
+    margin-bottom:10px;
+
+}
+
+.description{
+
+    text-align:center;
+
+    font-size:20px;
+
+    color:#444;
+
+    margin-bottom:25px;
+
+}
+
+.product-story{
+
+    background:#f5ebe0;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    line-height:1.7;
+
+    margin-bottom:25px;
+
+    color:#4b2e1f;
+
+}
+
+.size-section{
+
+    margin-bottom:25px;
+
+}
+
+.size-section h3{
+
+    color:#6f4e37;
+
+    margin-bottom:15px;
+
+    font-size:24px;
+
+}
+
+.size-section label{
+
+    display:block;
+
+    margin-bottom:12px;
+
+    padding:18px;
+
+    background:#f5ebe0;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.size-section label:hover{
+
+    background:#eadbc8;
+
+}
+
+.nutrition-box{
+
+    background:#f5ebe0;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.nutrition-box h3{
+
+    color:#6f4e37;
+
+    margin-bottom:10px;
+
+}
+
+.price{
+
+    text-align:center;
+
+    font-size:70px;
+
+    font-weight:bold;
+
+    color:#6f4e37;
+
+    margin:30px 0;
+
+}
+
+button{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:15px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#addCartBtn{
+
+    background:#6f4e37;
+
+    color:white;
+
+}
+
+#addCartBtn:hover{
+
+    background:#5b3b22;
+
+}
+
+.back-btn{
+
+    background:#d6c5b4;
+
+    color:#5a3418;
+
+}
+
+.back-btn:hover{
+
+    background:#c9b49f;
+
+}
+
+.size-section input[type="radio"]{
+
+    display:none;
+
+}
+
+.size-section label{
+
+    display:block;
+
+    margin-bottom:12px;
+
+    padding:18px;
+
+    background:#f5ebe0;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.size-section label:hover{
+
+    background:#eadbc8;
+
+}
+
+.size-section input[type="radio"]:checked + span{
+
+    color:white;
+
+}
+
+.selected-size{
+
+    background:#6f4e37 !important;
+
+    color:white !important;
+
+    box-shadow:
+    0 5px 15px rgba(
+        111,
+        78,
+        55,
+        .4
+    );
+
+}
+
+.selected-size h3{
+
+    color:white;
+
+}

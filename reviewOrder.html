@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Review Order</title>
+
+    <link rel="stylesheet"
+    href="reviewOrder.css">
+
+</head>
+
+<body>
+
+    <div class="review-container">
+
+        <img
+        src="img/LogoCoffy.png"
+        class="logo">
+
+        <h1>Review Your Order</h1>
+
+        <div class="section">
+
+            <h2>Customer Information</h2>
+
+            <p>
+
+                <strong>Name:</strong>
+
+                <span id="reviewName"></span>
+
+            </p>
+
+            <p>
+
+                <strong>Email:</strong>
+
+                <span id="reviewEmail"></span>
+
+            </p>
+
+            <p>
+
+                <strong>Phone:</strong>
+
+                <span id="reviewPhone"></span>
+
+            </p>
+
+        </div>
+
+        <div class="section" id="addressSection">
+
+        <h2>Shipping Address</h2>
+
+        <p id="reviewAddress"></p>
+
+        </div>
+
+        <div class="section">
+
+            <h2>Order Details</h2>
+
+            <p>
+
+                <strong>Order Type:</strong>
+
+                <span id="reviewOrderType"></span>
+
+            </p>
+
+            <p>
+
+                <strong>Estimated Time:</strong>
+
+                <span id="estimatedTime"></span>
+
+            </p>
+
+        </div>
+
+        <div class="section">
+
+            <h2>Order Summary</h2>
+
+            <div id="orderItems"></div>
+
+        </div>
+
+        <div class="section total-section">
+
+            <h2>
+
+                Total:
+                <span id="reviewTotal"></span>
+
+            </h2>
+
+        </div>
+
+        <button id="placeFinalOrder">
+
+            Place Order →
+
+        </button>
+
+    </div>
+
+    <script src="reviewOrder.js"></script>
+
+</body>
+
+</html>

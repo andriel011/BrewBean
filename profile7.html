@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Brew & Bean Coffee Co.</title>
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="profile-container">
+        <img src="img/LogoCoffy.png" alt="Logo" class="logo">
+        <div class="profile-card">
+            <h2>User Profile</h2>
+            <div class="avatar-container">
+                <img src="img/defaultProfile.png"
+                id="profileImage"
+                class="profile-image"
+                alt="Profile Photo">
+                <input type="file"
+                id="imageUpload"
+                accept="image/*">
+            </div>
+            <div class="profile-info">
+            <p><strong>Username:</strong> <span id="usernameDisplay"></span></p>
+            <p><strong>Email:</strong> <span id="emailDisplay"></span></p>
+            </div>
+            <button id="backBtn">
+             Back to Store
+            </button>
+            <button id="editBtn">
+            Edit Profile
+            </button>
+          <button onclick="window.location.href='orderHistory.html'">
+            Order History
+            </button>
+            <button id="logoutBtn">
+            Logout
+         </button>
+        </div>
+    </div>
+    <script src="profile.js"></script>
+</body>
+</html>

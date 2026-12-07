@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Order Confirmation</title>
+
+    <link rel="stylesheet"
+    href="orderConfirmation.css">
+
+</head>
+
+<body>
+
+    <div class="confirmation-container">
+
+        <img
+        src="img/LogoCoffy.png"
+        class="logo">
+
+        <div class="success-icon">
+
+            ✅
+
+        </div>
+
+        <h1>
+
+            Thank You For Your Order!
+
+        </h1>
+
+        <p class="subtitle">
+
+            Your order has been
+            successfully placed
+            and is now being prepared.
+
+        </p>
+
+        <div class="section">
+
+            <h2>Customer Information</h2>
+
+            <p>
+
+                <strong>Name:</strong>
+
+                <span id="confirmName"></span>
+
+            </p>
+
+            <p>
+
+                <strong>Email:</strong>
+
+                <span id="confirmEmail"></span>
+
+            </p>
+
+        </div>
+
+       <div class="section" id="pickupSection">
+
+    <h2>Pickup Address</h2>
+
+    <p id="confirmAddress"></p>
+
+    </div>
+
+            <div class="section">
+
+            <h2>Order Details</h2>
+
+        <p>
+        <strong>Order Type:</strong>
+        <span id="confirmOrderType"></span>
+        </p>
+
+        <p>
+        <strong>Order Number:</strong>
+        #<span id="orderNumber"></span>
+        </p>
+
+        <p>
+        <strong>Order Date:</strong>
+        <span id="orderDate"></span>
+        </p>
+
+        <p>
+        <strong>Order Time:</strong>
+        <span id="orderTime"></span>
+        </p>
+
+
+        </div>
+
+        <div class="section">
+
+            <h2>Order Summary</h2>
+
+            <div id="confirmItems"></div>
+
+        </div>
+
+        <div class="total-box">
+
+            Total Paid:
+
+            <span id="confirmTotal"></span>
+
+        </div>
+
+        <div class="delivery-box">
+
+            ⏱️ Estimated Preparation Time:
+
+            <span id="prepTime"></span>
+
+        </div>
+
+        <button id="backStoreBtn">
+
+            Back To Store
+
+        </button>
+
+    </div>
+
+    <script src="orderConfirmation.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        180deg,
+        #a67c52 0%,
+        #c9a27e 35%,
+        #e8d5c4 70%,
+        #f7f0e8 100%
+    );
+}
+.profile-container{
+    text-align:center;
+}
+.logo{
+    width:220px;
+    margin-bottom:20px;
+}
+.profile-card{
+    width:400px;
+    background:rgba(255,255,255,.85);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+.profile-card h2{
+    color:#5a3418;
+    margin-bottom:20px;
+}
+.avatar-container{
+    text-align:center;
+    margin-bottom:20px;
+}
+.profile-image{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #6f4e37;
+    margin-bottom:15px;
+}
+#imageUpload{
+    display:block;
+    margin:auto;
+}
+.profile-info{
+    color:#4b2e1f;
+    line-height:2;
+    margin-bottom:25px;
+}
+.profile-info p{
+    margin-bottom:8px;
+}
+button{
+    width:100%;
+    padding:12px;
+    margin-bottom:10px;
+    background:#6f4e37;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
+button:hover{
+    background:#5b3b22;
+}
+#editBtn{
+    margin-bottom:10px;
+}
+#logoutBtn{
+    background:#8b0000;
+}
+#logoutBtn:hover{
+    background:#660000;
+}
+#backBtn{
+    background:#8b5e3c;
+}
+#backBtn:hover{
+    background:#6f4e37;
+}

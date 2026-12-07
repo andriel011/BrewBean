@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Cappuccino | Brew & Bean</title>
+
+    <link rel="stylesheet"
+    href="product.css">
+
+</head>
+
+<body data-product="Cappuccino">
+
+    <div class="product-container">
+
+        <img
+        src="../img/LogoCoffy.png"
+        class="product-logo">
+
+        <img
+        src="../img/cappuccino.webp"
+        class="product-image">
+
+        <div class="product-content">
+
+            <h1>☕ Cappuccino</h1>
+
+            <p class="description">
+
+                Classic Italian coffee
+                topped with rich milk foam.
+
+            </p>
+
+            <div class="product-story">
+
+                A cappuccino combines rich
+                espresso, steamed milk,
+                and a thick layer of milk foam.
+                The result is a balanced,
+                creamy coffee experience with
+                a smooth texture and bold taste.
+
+            </div>
+
+            <div class="size-section">
+
+                <h3>Choose Your Size</h3>
+
+                <label>
+
+                    <input
+                    type="radio"
+                    name="size"
+                    value="4.99"
+                    checked>
+
+                    Small (12 oz) - $4.99
+
+                </label>
+
+                <label>
+
+                    <input
+                    type="radio"
+                    name="size"
+                    value="5.99">
+
+                    Medium (16 oz) - $5.99
+
+                </label>
+
+                <label>
+
+                    <input
+                    type="radio"
+                    name="size"
+                    value="6.99">
+
+                    Large (20 oz) - $6.99
+
+                </label>
+
+            </div>
+
+            <div class="nutrition-box">
+
+                <h3>Nutrition & Ingredients</h3>
+
+                <p>
+                    <strong>Calories:</strong>
+                    120
+                </p>
+
+                <p>
+                    <strong>Ingredients:</strong>
+                    Espresso, Milk, Milk Foam
+                </p>
+
+                <p>
+                    <strong>Caffeine:</strong>
+                    Medium
+                </p>
+
+            </div>
+
+            <div class="price">
+
+                $<span id="productPrice">
+                    4.99
+                </span>
+
+            </div>
+
+            <button id="addCartBtn">
+
+                Add To Cart
+
+            </button>
+
+            <button
+            class="back-btn"
+            onclick="window.location.href='../FoodMenu2.html'">
+
+                Back To Menu
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="product.js"></script>
+
+</body>
+
+</html>
