@@ -27,7 +27,7 @@ Brew & Bean Coffee Co. is a web-based coffee shop application developed as an ac
 
 ### Frontend
  HTML5
- CSS3
+ CSS
  JavaScript
 
 ### Backend
@@ -156,9 +156,9 @@ http://localhost/BrewBean/
 
 ## 👨‍💻 Author
 
-Andriel Morla
-Enmanuel Orellano 
-LaGuardia Community College
+- Andriel Morla
+- Enmanuel Orellano 
+- LaGuardia Community College
 
 ## 📄 License
 
